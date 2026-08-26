@@ -1,0 +1,33 @@
+# 💱 Currency Convert
+
+A simple and responsive Currency Converter Web Application built using HTML, CSS, and JavaScript.
+
+It allows users to select two currencies and convert an amount from one currency to another using real-time exchange rates.
+
+## 🚀 Features
+
+- 🌍 Select currencies from a dropdown
+- 💰 Convert currency amounts easily
+- 🔄 Swap From/To currencies
+- 📱 Responsive design
+- ⚡ Real-time exchange rates using Currency API
+- 🎨 Simple and user-friendly interface
+
+## 🛠️ Technologies Used
+
+- HTML5 – Structure of the webpage
+- CSS3 – Styling and responsive design
+- JavaScript – Functionality and API integration
+- Currency API – Fetching exchange rates
+
+## 🔑 API
+
+This project uses a currency exchange API to fetch the latest exchange rates.
+
+**API Base URL:**
+"https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies"
+
+
+## 👨‍💻 Author
+
+Himanshu Jain

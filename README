@@ -4,6 +4,10 @@ A simple and responsive Currency Converter Web Application built using HTML, CSS
 
 It allows users to select two currencies and convert an amount from one currency to another using real-time exchange rates.
 
+## 🌐 Live Demo
+
+"https://dev-himanshu02.github.io/Currency-Converter-/"
+
 ## 🚀 Features
 
 - 🌍 Select currencies from a dropdown
